@@ -4,3 +4,7 @@
 xcuserdata/
 DerivedData/
 .DS_Store
+
+# Agent tooling state (Claude Code / oh-my-claudecode)
+.claude/
+.omc/
